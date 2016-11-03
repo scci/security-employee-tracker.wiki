@@ -1,6 +1,7 @@
-1. From SSH, execute `git clone https://github.com/scci/security-employee-tracker.git` in your web root directory.
-2. Set your domain to point to the `security-employee-tracker/public` directory.
-3. From SSH, execute `composer install` from within the `security-employee-tracker` directory.
+1. From SSH, clone the application into your web root directory. 
+`git clone https://github.com/scci/security-employee-tracker.git`
+2. Set your domain to point to the _security-employee-tracker/public_ directory.
+3. From SSH, execute `composer install` from within the _security-employee-tracker_ directory.
 4. Navigate to your site/install. IE: http://set.company.com/install or http://localhost/security-employee-tracker/public/install
   1. Follow the on screen prompts. 
   2. Update your .env file as needed.
