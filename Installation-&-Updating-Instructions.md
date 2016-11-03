@@ -10,3 +10,8 @@
   6. Note: Install page will only be available upon initialization.
 6. Create a cron job/scheduled task: `* * * * * php /path/to/artisan schedule:run >> /dev/null 2>&1` (artisan is located in the application root directory.)
 7. From SSH, execute `php artisan generate:key` to have one unique to you (heightened security).
+
+## Updating
+
+* Execute `git pull`.
+* If there was a database update/new migration files, execute `php artisan migrate --force`
