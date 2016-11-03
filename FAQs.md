@@ -34,3 +34,6 @@ NOTE: The initial login after setting up ldap will take some time as your users 
 **What do I do on each page?**
 
 * At the top of each page is a clickable question mark. Click that and the page help will display explaining how to utilize the page.
+
+**Encryption Type**
+Encryption is automatically done on user files and sessions. It is also done on attachments when the user marks the file as having PII. Laravel's encrypter uses OpenSSL to provide AES-256 encryption.
