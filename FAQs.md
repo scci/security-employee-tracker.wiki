@@ -1,0 +1,32 @@
+1. Change the PHP max execution time to a higher value such as 60 seconds.
+2. From SSH, execute `php artisan migrate --force` and then go to your URL/install/user. IE: http://set.company.com/install/user
+3. Review the log contents: /storage/logs/laravel.log
+
+**Using LDAP (After Install)**
+
+* `config/adldap.php` - input your ldap credentials. This file should have enough comments to help you.
+* Insert a new auth driver inside your `config/auth.php` file:
+
+    ```php
+    'providers' => [
+        'users' => [
+            'driver' => 'adldap', // Was 'eloquent'.
+            'model'  => App\User::class,
+        ],
+    ],
+    ```
+* For more customizing options, visit: https://github.com/Adldap2/Adldap2-Laravel
+
+NOTE: The initial login after setting up ldap will take some time as your users are imported into SET.
+
+**Hard coding Admins**
+
+* `config/auth.php` - line 111, set each username, you may have multiples. 
+
+**Additional Customization**
+
+* Review each file in the config directory. This application is also built on the [Laravel](https://laravel.com/docs/master/) framework. You may also review their documentation for additional settings to use.
+
+**What do I do on each page?**
+
+* At the top of each page is a clickable question mark. Click that and the page help will display explaining how to utilize the page.
