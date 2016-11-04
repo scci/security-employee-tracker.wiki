@@ -1,3 +1,5 @@
+**Issues with Installation**
+
 1. Change the PHP max execution time to a higher value such as 60 seconds.
 2. From SSH, execute `php artisan migrate --force` and then go to your URL/install/user. IE: http://set.company.com/install/user
 3. Review the log contents: /storage/logs/laravel.log
