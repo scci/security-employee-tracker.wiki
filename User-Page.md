@@ -1,4 +1,4 @@
-![User Page](http://i.imgur.com/Ouhuu6l.jpg)
+[[http://i.imgur.com/Ouhuu6l.jpg]]
 
 The user page lists all relevant information about a user including:
 * Name
