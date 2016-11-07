@@ -1,5 +1,5 @@
 [[http://i.imgur.com/Ouhuu6l.jpg]]
-(full size)[http://i.imgur.com/Ouhuu6l.jpg]
+[full size](http://i.imgur.com/Ouhuu6l.jpg)
 
 The user page lists all relevant information about a user including:
 * Name
