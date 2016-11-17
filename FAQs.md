@@ -18,6 +18,8 @@ Add the following to your .env file and fill in the values where applicable.
     ADLDAP_DOMAIN_CONTROLER2=
     ADLDAP_ADMIN_USERNAME=
     ADLDAP_ADMIN_PASSWORD=
+
+    ADLDAP_LIMITATION_FILTER=
     
 * For more customizing options, view your `config/adldap.php` and `config/adldap_auth.php` files. Additionally, visit: https://github.com/Adldap2/Adldap2-Laravel
 
