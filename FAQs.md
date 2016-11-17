@@ -6,20 +6,22 @@
 
 **Using LDAP (After Install)**
 
-* `config/adldap.php` - input your ldap credentials. This file should have enough comments to help you.
-* Insert a new auth driver inside your `config/auth.php` file:
+Add the following to your .env file and fill in the values where applicable.
 
-    ```php
-    'providers' => [
-        'users' => [
-            'driver' => 'adldap', // Was 'eloquent'.
-            'model'  => App\User::class,
-        ],
-    ],
-    ```
-* For more customizing options, visit: https://github.com/Adldap2/Adldap2-Laravel
+    
+    AUTH_DRIVER=adldap
 
-NOTE: The initial login after setting up ldap will take some time as your users are imported into SET.
+    ADLDAP_ACCOUNT_PREFIX=
+    ADLDAP_ACCOUNT_SUFFIX=
+    ADLDAP_BASE_DN=
+    ADLDAP_DOMAIN_CONTROLER1=
+    ADLDAP_DOMAIN_CONTROLER2=
+    ADLDAP_ADMIN_USERNAME=
+    ADLDAP_ADMIN_PASSWORD=
+    
+* For more customizing options, view your `config/adldap.php` and `config/adldap_auth.php` files. Additionally, visit: https://github.com/Adldap2/Adldap2-Laravel
+
+NOTE: Users are imported/synced via the cron job once every hour.
 
 **Hard coding Admins**
 
