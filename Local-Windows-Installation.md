@@ -15,6 +15,6 @@ OPTIONAL STEPS:
 1. If you wish to have your application update training, grab users from ldap, etc..., you will need to setup a scheduled task. Setup the task to run every minute and call php to execute artisan. [Window's guide on setting up a scheduled task](https://technet.microsoft.com/en-us/library/cc748993(v=ws.11).aspx)
 The command itself will be `php C:\XAMPP\htdocs\security-employee-tracker\artisan`
 
-2. If you would like to have a URL that is easier to use such as http://set.dev, then you need to setup a [Virtual Host](https://delanomaloney.com/2013/07/10/how-to-set-up-virtual-hosts-using-xampp/).
+2. If you would like to have a URL that is easier to use such as `http://set.dev`, then you need to setup a [Virtual Host](https://delanomaloney.com/2013/07/10/how-to-set-up-virtual-hosts-using-xampp/).
 
 
