@@ -44,3 +44,7 @@ NOTE: Users are imported/synced via the cron job once every hour.
 **Encryption Type**
 
 Encryption is automatically done on user files and sessions. It is also done on attachments when the user marks the file as having PII. Laravel's encrypter uses OpenSSL to provide AES-256 encryption.
+
+**Local Windows Setup**
+
+See the [Local Windows Installation Guide](https://github.com/scci/security-employee-tracker/wiki/Local-Windows-Installation)
