@@ -6,7 +6,7 @@
 
 **Using LDAP (After Install)**
 
-Add the following to your .env file and fill in the values where applicable.
+Add the following to your .env file and fill in the values where applicable. Be aware there is also an interface in the administrator section to set this up as well.
 
     
     AUTH_DRIVER=adldap
